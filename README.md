@@ -1,8 +1,8 @@
 # Atlas Public Docs
 
-Public-facing documentation for Atlas-style technical visibility audits.
+Atlas is a website audit tool that Sulayman Bowles built when [Gold Spike AI](https://goldspike.us/) was called VOID.
 
-Atlas documentation should make VOID look technically real without exposing private client data or overstating evidence.
+Use these notes to distinguish what a crawler saw from what a browser displayed. The [Atlas case study](https://sulayman-bowles.dev/writing/atlas-building-an-evidence-console) walks through two saved page captures.
 
 ## Start Here
 
