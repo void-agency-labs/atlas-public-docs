@@ -1,6 +1,6 @@
 # Atlas Public Docs
 
-Atlas is a website audit tool that Sulayman Bowles built when [Gold Spike AI](https://goldspike.us/) was called VOID.
+Atlas is a website audit tool that Sulayman Bowles built when [Gold Spike](https://goldspike.us/) was called VOID.
 
 Use these notes to distinguish what a crawler saw from what a browser displayed. The [Atlas case study](https://sulayman-bowles.dev/writing/atlas-building-an-evidence-console) walks through two saved page captures.
 
